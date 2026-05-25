@@ -70,7 +70,7 @@ decodelabs-backend-project1/
  
 ### 1. Clone the repository
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/abdelrahman228/DecodeLabs-Internship_Week3.git>
 cd decodelabs-backend-project1
 ```
  
